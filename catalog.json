@@ -12,12 +12,16 @@
       "name": "Dmultiplayertemplate",
       "package": "com.example.dmultiplayertemplate",
       "screenshots": [],
-      "size": 130340507,
+      "size": 130340507.0,
       "type": "game",
       "updated": "2026-12-11T20:40:32Z",
-      "versionCode": 1,
+      "versionCode": 1.0,
       "versionName": "1.0.0"
     }
   ],
-  "store": {}
+  "store": {
+    "developer": "RAED رائد",
+    "name": "ARAB STORE متجر العرب",
+    "ntfyTopic": "store-4d98695bda68d6d422"
+  }
 }
