@@ -1,0 +1,23 @@
+{
+  "apps": [
+    {
+      "apk": "https://github.com/raedasady76-a11y/raed/releases/download/com-example-dmultiplayertemplate-v1/com-example-dmultiplayertemplate-v1.apk",
+      "category": "action",
+      "changelog": "",
+      "description": "",
+      "developer": "",
+      "icon": "https://raw.githubusercontent.com/raedasady76-a11y/raed/main/media/com-example-dmultiplayertemplate/icon-1.png",
+      "id": "com-example-dmultiplayertemplate",
+      "minAndroid": "",
+      "name": "Dmultiplayertemplate",
+      "package": "com.example.dmultiplayertemplate",
+      "screenshots": [],
+      "size": 130340507,
+      "type": "game",
+      "updated": "2026-12-11T20:40:32Z",
+      "versionCode": 1,
+      "versionName": "1.0.0"
+    }
+  ],
+  "store": {}
+}
