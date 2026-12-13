@@ -1,22 +1,24 @@
 {
   "apps": [
     {
-      "apk": "https://github.com/raedasady76-a11y/raed/releases/download/com-raed-store-v1/com-raed-store-v1.apk",
+      "apk": "https://github.com/raedasady76-a11y/raed/releases/download/com-raed-store-v2/com-raed-store-v2.apk",
       "category": "productivity",
-      "changelog": "",
+      "changelog": "تم تعديل مشاكل التطبيق",
       "description": "",
-      "developer": "",
-      "icon": "https://raw.githubusercontent.com/raedasady76-a11y/raed/main/media/com-raed-store/icon-1.png",
+      "developer": "RAED رائد",
+      "icon": "https://raw.githubusercontent.com/raedasady76-a11y/raed/main/media/com-raed-store/icon-2.png",
       "id": "com-raed-store",
       "minAndroid": "",
       "name": "متجر العرب ARAB STORE",
       "package": "com.raed.store",
-      "screenshots": [],
-      "size": 118650552,
+      "screenshots": [
+        "https://raw.githubusercontent.com/raedasady76-a11y/raed/main/media/com-raed-store/s1-2.jpg"
+      ],
+      "size": 30951644,
       "type": "app",
-      "updated": "2026-12-11T21:11:38Z",
-      "versionCode": 1,
-      "versionName": "1.0"
+      "updated": "2026-12-13T12:09:20Z",
+      "versionCode": 2,
+      "versionName": "1.1"
     },
     {
       "apk": "https://github.com/raedasady76-a11y/raed/releases/download/com-example-dmultiplayertemplate-v1/com-example-dmultiplayertemplate-v1.apk",
