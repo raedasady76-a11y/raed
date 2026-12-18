@@ -1,24 +1,35 @@
 {
   "apps": [
     {
-      "apk": "https://github.com/raedasady76-a11y/raed/releases/download/com-raed-store-v2/com-raed-store-v2.apk",
+      "apk": "https://github.com/raedasady76-a11y/raed/releases/download/com-raed-store-v3/com-raed-store-v3.apk",
       "category": "productivity",
-      "changelog": "تم تعديل مشاكل التطبيق",
+      "changelog": "",
       "description": "",
       "developer": "RAED رائد",
-      "icon": "https://raw.githubusercontent.com/raedasady76-a11y/raed/main/media/com-raed-store/icon-2.png",
+      "history": [
+        {
+          "apk": "https://github.com/raedasady76-a11y/raed/releases/download/com-raed-store-v2/com-raed-store-v2.apk",
+          "size": 30951644,
+          "updated": "2026-12-13T12:09:20Z",
+          "versionCode": 2,
+          "versionName": "1.1"
+        }
+      ],
+      "icon": "https://raw.githubusercontent.com/raedasady76-a11y/raed/main/media/com-raed-store/icon-3.png",
       "id": "com-raed-store",
       "minAndroid": "",
       "name": "متجر العرب ARAB STORE",
       "package": "com.raed.store",
       "screenshots": [
-        "https://raw.githubusercontent.com/raedasady76-a11y/raed/main/media/com-raed-store/s1-2.jpg"
+        "https://raw.githubusercontent.com/raedasady76-a11y/raed/main/media/com-raed-store/s1-3.jpg",
+        "https://raw.githubusercontent.com/raedasady76-a11y/raed/main/media/com-raed-store/s2-3.jpg",
+        "https://raw.githubusercontent.com/raedasady76-a11y/raed/main/media/com-raed-store/s3-3.jpg"
       ],
-      "size": 30951644,
+      "size": 30963932,
       "type": "app",
-      "updated": "2026-12-13T12:09:20Z",
-      "versionCode": 2,
-      "versionName": "1.1"
+      "updated": "2026-12-18T17:27:02Z",
+      "versionCode": 3,
+      "versionName": "1.2"
     },
     {
       "apk": "https://github.com/raedasady76-a11y/raed/releases/download/com-example-dmultiplayertemplate-v1/com-example-dmultiplayertemplate-v1.apk",
@@ -41,7 +52,12 @@
   ],
   "store": {
     "developer": "RAED رائد",
+    "forceUpdate": false,
     "name": "ARAB STORE متجر العرب",
-    "ntfyTopic": "store-4d98695bda68d6d422"
+    "ntfyTopic": "store-4d98695bda68d6d422",
+    "package": "com.raed.store",
+    "updateUrl": "https://github.com/raedasady76-a11y/raed/releases/download/com-raed-store-v3/com-raed-store-v3.apk",
+    "versionCode": 3,
+    "versionName": "1.2"
   }
 }
